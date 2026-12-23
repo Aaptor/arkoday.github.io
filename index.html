@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=18">
+  <link rel="stylesheet" href="styles.css?v=20">
   <script>
     (function(){var t=localStorage.getItem("theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}})();
   </script>
@@ -84,7 +84,88 @@
         </div>
       </section>
 
-      <!-- 2. Latest Note / Blog Showcase -->
+      <!-- 2. Featured Project Showcase -->
+      <section aria-labelledby="featured-project-heading">
+        <div class="section-head">
+          <span class="eyebrow">Featured build</span>
+          <h2 id="featured-project-heading">Featured Project</h2>
+        </div>
+
+        <article class="featured-project-card reveal">
+          <a
+            class="featured-project-thumb"
+            href="https://kiton.arkoday.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Kit On live web app"
+          >
+            <img
+              src="./images/just-today-preview.png"
+              width="960"
+              height="600"
+              alt="Kit On retro pixel workout app featuring Mr. Clive"
+              loading="lazy"
+            />
+          </a>
+
+          <div class="featured-project-body">
+            <div class="featured-note-meta">
+              <span class="featured-note-badge">Live PWA</span>
+              <span>kiton.arkoday.com</span>
+            </div>
+
+            <h3 class="featured-note-title">
+              <a
+                href="https://kiton.arkoday.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Kit On
+              </a>
+            </h3>
+
+            <p class="featured-project-desc">
+              Time-efficient, offline-first workout PWA built around Failure Mode (4 full-body compounds, 2 sets to absolute failure), backed by a 98-exercise generator, procedural Web Audio music &amp; SFX, an activity heat map, and an insufferably smug PE-teacher mascot (Mr. Clive).
+            </p>
+
+            <p class="featured-project-desc">
+              Designed primarily as an exercise in product engineering and UX: an average busy person can jump straight into a session with zero sign-up and minimal preparation. Options and configuration are kept deliberately constrained to eliminate decision fatigue, while Mr. Clive adds a personality-driven incentive to see workouts through — letting users focus purely on showing up consistently and putting in maximal effort.
+            </p>
+
+            <div class="featured-note-footer">
+              <ul class="tags">
+                <li>Product Engineering</li>
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>PWA</li>
+                <li>Web Audio</li>
+                <li>Vitest</li>
+              </ul>
+              <div class="featured-note-links">
+                <a
+                  class="read-link"
+                  href="https://kiton.arkoday.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Launch app &nearr;
+                </a>
+                <a
+                  class="all-notes-link"
+                  href="https://github.com/Aaptor/Just-Today"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub &nearr;
+                </a>
+                <a class="all-notes-link" href="./projects.html">All projects &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 3. Latest Note / Blog Showcase -->
       <section aria-labelledby="featured-note-heading">
         <div class="section-head">
           <span class="eyebrow">Latest writing</span>
@@ -250,7 +331,7 @@
         <a href="https://github.com/Aaptor" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/arkoday-roychowdhury-810749230/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </span>
-      <span>Last updated: September 2026</span>
+      <span>Last updated: December 2026</span>
     </div>
   </footer>
   <script src="./js/theme.js?v=2" defer></script>
