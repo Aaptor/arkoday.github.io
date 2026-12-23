@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=18">
+  <link rel="stylesheet" href="styles.css?v=19">
   <script>
     (function(){var t=localStorage.getItem("theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}})();
   </script>
@@ -60,21 +60,63 @@
       <section>
         <ul class="project-grid">
           <li>
-            <div class="project-card card-placeholder reveal">
-              <span class="project-thumb">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity:0.6"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
-                <span>Project preview</span>
-              </span>
-              <span class="project-card-body">
-                <h3>Upcoming project</h3>
+            <article class="project-card reveal">
+              <a
+                class="project-thumb"
+                href="https://aaptor.github.io/Just-Today/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Just Today live web app"
+              >
+                <img
+                  src="./images/just-today-preview.png"
+                  width="960"
+                  height="600"
+                  alt="Just Today retro pixel workout app featuring Mr. Clive"
+                  loading="lazy"
+                />
+              </a>
+              <div class="project-card-body">
+                <h3>
+                  <a
+                    class="project-title-link"
+                    href="https://aaptor.github.io/Just-Today/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Just Today
+                  </a>
+                </h3>
                 <p class="muted small">
-                  Case study, architecture write-up, and codebase in preparation.
+                  Offline-first daily workout PWA featuring a movement-pattern exercise generator (98 exercises), Failure Mode, procedural Web Audio music &amp; SFX, activity heat map, and an insufferably smug PE-teacher mascot (Mr. Clive).
                 </p>
                 <ul class="tags">
-                  <li>In progress</li>
+                  <li>React</li>
+                  <li>TypeScript</li>
+                  <li>PWA</li>
+                  <li>Web Audio</li>
+                  <li>Vitest</li>
                 </ul>
-              </span>
-            </div>
+                <div class="project-card-links">
+                  <a
+                    class="project-link-primary"
+                    href="https://aaptor.github.io/Just-Today/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Launch app &nearr;
+                  </a>
+                  <a
+                    class="project-link-secondary"
+                    href="https://github.com/Aaptor/Just-Today"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub &nearr;
+                  </a>
+                </div>
+              </div>
+            </article>
           </li>
           <li>
             <div class="project-card card-placeholder reveal">
@@ -106,7 +148,7 @@
         <a href="https://github.com/Aaptor" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/arkoday-roychowdhury-810749230/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </span>
-      <span>Last updated: September 2026</span>
+      <span>Last updated: December 2026</span>
     </div>
   </footer>
   <script src="./js/theme.js" defer></script>

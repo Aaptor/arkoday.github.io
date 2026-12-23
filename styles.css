@@ -823,6 +823,45 @@ a:hover {
   margin-top: auto;
 }
 
+.project-title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.project-card:hover .project-title-link {
+  color: var(--accent);
+}
+
+.project-card-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.project-link-primary {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.project-link-primary:hover {
+  text-decoration: underline;
+}
+
+.project-link-secondary {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.project-link-secondary:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
 /* ---- Featured Note Showcase --------------------------------------------- */
 
 .featured-note-card {
